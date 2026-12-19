@@ -1,9 +1,7 @@
-Class Attendance PWA v7
+Class Attendance PWA v8
 
-Upload all files and icons/ folder to the existing GitHub Pages repository root. Replace the v6 files.
+OneDrive sharing has been removed. Both Backup all (JSON) and Finish Attendance & Download Backup now request a JSON file download to the Android Downloads folder. The finish button does not lock or close the session; it saves current marks and requests a backup. Verify the downloaded file exists.
 
-If Android denies Web Share file permission, the app requests a JSON download instead and displays steps for uploading through the OneDrive Android app (+ > Upload > Downloads). Direct OneDrive upload is NOT supported by this version.
+To update: upload the extracted files to the root of the existing GitHub Pages repository, replacing prior files; commit; wait for deployment; open online and close/reopen the installed PWA to activate the updated offline cache. Existing data stays in the same browser origin.
 
-The app retains alphabetical last-name ordering in attendance, CSV, and JSON backups. Existing browser data is unchanged.
-
-After GitHub Pages deployment, open the PWA online and close/reopen to activate the new service worker. Keep secure backups.
+Alphabetical ordering by last name is retained for rosters, attendance screens, CSV exports and JSON backups. Never put student records or backup files in the public GitHub repository.
