@@ -1,9 +1,9 @@
-Class Attendance PWA v6 - GitHub Pages
+Class Attendance PWA v7
 
-Upload all files and icons/ folder to the ROOT of your existing class-attendance repository, replacing the previous versions. Do not upload student records.
+Upload all files and icons/ folder to the existing GitHub Pages repository root. Replace the v6 files.
 
-New: Backup to OneDrive / Share opens Android sharing with a JSON file. Choose OneDrive, your City Tech account, and the destination folder. This is NOT an automatic OneDrive upload. Verify the file in OneDrive. Backup to Downloads remains available. Finish Attendance now opens sharing.
+If Android denies Web Share file permission, the app requests a JSON download instead and displays steps for uploading through the OneDrive Android app (+ > Upload > Downloads). Direct OneDrive upload is NOT supported by this version.
 
-Student rosters are sorted by last name (then first name and ID) for display, CSV exports, and JSON backups. Existing data is retained in the same browser origin.
+The app retains alphabetical last-name ordering in attendance, CSV, and JSON backups. Existing browser data is unchanged.
 
-Wait for GitHub Pages deployment, then reload the installed PWA while online. The new service worker cache version replaces v5 after the update is activated; closing and reopening may be needed.
+After GitHub Pages deployment, open the PWA online and close/reopen to activate the new service worker. Keep secure backups.
