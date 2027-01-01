@@ -1,14 +1,13 @@
-Class Attendance PWA Version 9.0
+Class Attendance PWA Version 10.0
 
-Upload the extracted files (index.html, app.js, sw.js, manifest.webmanifest and icons/) to the ROOT of your existing GitHub Pages repository, replacing prior files. Do not upload this ZIP directly. Do not upload any student records or backups.
+Upload the extracted files (index.html, app.js, sw.js, manifest.webmanifest and icons/) to the ROOT of your existing GitHub Pages repository, replacing prior files. Do not upload this ZIP directly. Do not upload student records or backups.
 
-Version 9 changes:
-- Finish Attendance closes/locks the selected attendance session; NO download.
-- Reopen Attendance unlocks a closed session for corrections.
-- Backup All (JSON) is the ONLY backup button, downloading all classes including open/closed status.
-- Backup reminder after two days, shown when the app is open.
-- Roster, attendance and exports sorted by last name, then first name and ID.
-- Visible version number at bottom of screen.
-- No OneDrive sharing code.
+Version 10 adds:
+- Attendance statistics: P, A, N and attendance percentages (N excluded from denominator), plus class average across marked records.
+- Custom attendance dates, including multiple sessions on one date.
+- Mark All Present with confirmation, available only on open sessions.
+- Roster management hidden behind a dedicated button.
 
-After GitHub Pages deployment, open the site online on Android, then fully close and reopen the installed PWA. The service worker uses a new cache version. Do not clear site data or uninstall the app; that may erase locally stored attendance. Make a backup before updating. If you still see an older interface, verify that GitHub has replaced index.html and app.js, and reload online before restarting the PWA.
+Retained: Finish/Reopen Attendance, backup to Downloads, two-day backup reminder, alphabetical rosters, CSV export, and local browser storage.
+
+Make a JSON backup before updating. After GitHub Pages deploys, open the app online and close/reopen the installed PWA. Never clear browser site data or uninstall before making a backup.
