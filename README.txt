@@ -1,13 +1,7 @@
-Class Attendance PWA Version 10.0
+Class Attendance PWA Version 1.0
 
-Upload the extracted files (index.html, app.js, sw.js, manifest.webmanifest and icons/) to the ROOT of your existing GitHub Pages repository, replacing prior files. Do not upload this ZIP directly. Do not upload student records or backups.
+Changes: version label reset to 1.0; student IDs hidden in attendance marking; new Attendance view button displays a horizontally scrollable table of all students and all dated sessions, with P/A/N colored cells and vertical date headers. IDs remain in CSV exports and JSON backups.
 
-Version 10 adds:
-- Attendance statistics: P, A, N and attendance percentages (N excluded from denominator), plus class average across marked records.
-- Custom attendance dates, including multiple sessions on one date.
-- Mark All Present with confirmation, available only on open sessions.
-- Roster management hidden behind a dedicated button.
+All earlier features remain, including statistics, custom dates, Mark All Present, collapsed roster management, Finish/Reopen Attendance, backup to Downloads, and offline support.
 
-Retained: Finish/Reopen Attendance, backup to Downloads, two-day backup reminder, alphabetical rosters, CSV export, and local browser storage.
-
-Make a JSON backup before updating. After GitHub Pages deploys, open the app online and close/reopen the installed PWA. Never clear browser site data or uninstall before making a backup.
+To update: first download and verify a JSON backup. Extract ZIP, upload the files and icons folder to the root of the existing GitHub Pages repository, replacing prior files, and commit. Once deployed, open the installed PWA online, then close and reopen it. Do not uninstall or clear browser data. Never upload student data or JSON backups to GitHub.
